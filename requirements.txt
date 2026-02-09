@@ -1,0 +1,14 @@
+# NDL OCR engine (ONNX)
+onnxruntime>=1.16.0
+pyyaml>=6.0
+
+# Image processing
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# PDF support (optional)
+pdf2image>=1.16.3
+
+# EXE build
+pyinstaller>=6.0.0
